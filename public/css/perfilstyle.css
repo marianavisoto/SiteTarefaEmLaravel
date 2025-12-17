@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;  
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #E0C5C4;
+    color: #9F8189;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 400;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+}
+
+header {
+    padding: 1rem;
+    background-color: #F0E1E0;
+    color: #8F727A;
+    text-align: center;
+}
+
+
+h2 {
+    color:#8F727A;
+    font-size: 1.2rem;
+}
+
+.perfil {
+    padding: 0 0.5rem;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding-left: 0;
+    align-items: center;
+    color: #A88D94;
+}
+
+.menu li a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: #A88D94;
+    font-weight: 600;
+}
+
+.button-sair {
+    background: transparent;
+    border: 0;
+    padding: 0;
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+
+.menu li a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+ 
+fieldset {
+    width: 400px;
+    text-align: center;
+    border: 2px solid ;
+    border-radius: 5px;
+    padding: 4rem;
+    background-color: #F0E1E0;
+
+}
+
+label {
+    padding: 2rem;
+}
+
+
+footer {
+    text-align: center;
+    padding: 2rem;
+}

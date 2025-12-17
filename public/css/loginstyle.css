@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;  
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #E0C5C4;
+    color: #9F8189;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 400;
+}
+
+header {
+    padding: 2rem;
+    background-color: #F0E1E0;
+    color: #8F727A;
+    text-align: center;
+}
+
+main, section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+}
+
+fieldset {
+    width: 350px;
+    text-align: center;
+    border: 2px solid ;
+    border-radius: 5px;
+    padding: 2rem;
+    background-color: #F0E1E0;
+
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0.3rem;
+}
+
+input[type="text"],input[type="password"],input[type="date"],input[type="email"] {
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 2px solid #8F727A;
+    outline: none;
+    border-radius: 5px;
+    background-color: #F0E1E0;
+}
+
+button {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #8F727A;
+    color: white;
+    cursor: pointer;
+}
+
+p {
+    text-align: center;
+    padding: 2rem;
+}
+
+.titulo {
+    padding: 0 0.5rem;
+}
